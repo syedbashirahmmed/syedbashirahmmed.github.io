@@ -142,6 +142,11 @@ nav{background:color-mix(in srgb,var(--navy) 94%,transparent);border-bottom:1px 
 nav .mono{background:var(--navy2);color:var(--gold);box-shadow:inset 0 0 0 1.5px var(--gold);font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:.06em}
 nav .links a{color:rgb(255 255 255/.86)}
 nav .links a:hover,nav .links a:focus-visible{background:rgb(255 255 255/.1);color:#fff}
+.nav-fb{order:2;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:999px;color:rgb(255 255 255/.86);background:rgb(255 255 255/.06);box-shadow:inset 0 0 0 1px rgb(255 255 255/.14);transition:background .2s,color .2s}
+.nav-fb:hover,.nav-fb:focus-visible{background:#1877F2;color:#fff;box-shadow:none}
+nav .links{order:1}
+@media(max-width:600px){.nav-fb{margin-left:auto}nav .links{order:3}}
+@media(prefers-reduced-motion:reduce){.nav-fb{transition:none}}
 .hero-band{background:radial-gradient(1200px 500px at 85% -10%,rgb(217 168 78/.22),transparent 60%),radial-gradient(900px 500px at 0% 0%,rgb(163 33 63/.25),transparent 55%),linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;padding-bottom:clamp(36px,5vw,72px)}
 .hero-band .kicker{color:var(--gold)}
 .hero-band h1{color:#fff}
@@ -355,6 +360,9 @@ html:not(.js) .totop{opacity:1;visibility:visible;transform:none}
       <a href="#travel">Travel</a>
       <a href="#contact">Contact</a>
     </div>
+    <a class="nav-fb" href="https://www.facebook.com/bashir728" target="_blank" rel="noopener me" aria-label="Facebook profile (opens in a new tab)" title="Facebook">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+    </a>
   </div>
 </nav>
 
